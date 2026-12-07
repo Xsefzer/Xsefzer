@@ -4,7 +4,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Networking and systems, open to any IT role, Montreal" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer%20science%20technology%20graduate%3BSystems%20%7C%20Networking%20%7C%20Virtualization%3BWazuh%20%C2%B7%20Active%20Directory%20%C2%B7%20PKI%3BStudying%20for%20CompTIA%20Security%2B%3BOpen%20to%20any%20IT%20internship)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer%20science%20technology%20graduate%3BSystems%20%7C%20Networking%20%7C%20Virtualization%3BWindows%20Server%20%C2%B7%20Active%20Directory%20%C2%B7%20PKI%3BCisco%20%C2%B7%20pfSense%20%C2%B7%20VPN%3BVMware%20ESXi%20%C2%B7%20Hyper-V%20%C2%B7%20Docker%3BPowerShell%20%C2%B7%20Bash%20%C2%B7%20Automation%3BTroubleshooting%20and%20problem%20solving%3BLooking%20for%20an%20IT%20internship)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](www.linkedin.com/in/yssflhl
 )
