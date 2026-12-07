@@ -6,7 +6,8 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer%20science%20technology%20graduate%3BSystems%20%7C%20Networking%20%7C%20Virtualization%3BWazuh%20%C2%B7%20Active%20Directory%20%C2%B7%20PKI%3BStudying%20for%20CompTIA%20Security%2B%3BOpen%20to%20any%20IT%20internship)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](LINKEDIN-URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](www.linkedin.com/in/yssflhl
+)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xsefzer)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yssflhl@gmail.com)
 
