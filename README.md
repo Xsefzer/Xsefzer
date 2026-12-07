@@ -2,9 +2,9 @@
 
 **Français** · [English](./README.en.md)
 
-<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Réseautique et systèmes, ouvert à tous les postes en TI, Montréal" />
+<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Réseau / systèmes / sécurité, Montréal" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+techniques+de+l%27informatique;Syst%C3%A8mes+%7C+R%C3%A9seau+%7C+Virtualisation;Wazuh+%C2%B7+Active+Directory+%C2%B7+PKI;CompTIA+Security%2B+en+pr%C3%A9paration;%C3%80+la+recherche+d%27un+stage+en+TI)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+techniques+de+l%27informatique;Syst%C3%A8mes+%7C+R%C3%A9seau+%7C+Virtualisation;Wazuh+%C2%B7+Active+Directory+%C2%B7+PKI;%C3%80+la+recherche+d%27un+stage+en+TI)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](LIEN-LINKEDIN)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xsefzer)
@@ -26,11 +26,11 @@ Ce qui me plaît, c'est de **comprendre comment fonctionnent les systèmes et le
 
 Ma façon de travailler :
 
-- Je **monte mes propres laboratoires** pour pratiquer ce que j'apprends
-- Je **documente tout** : commandes, captures, problèmes rencontrés et solutions
+- Je monte mes propres laboratoires pour pratiquer ce que j'apprends
+- Je documente tout : commandes, captures, problèmes rencontrés et solutions
 - Je ne lâche pas un problème technique tant que je n'ai pas trouvé la cause
 
-🔎 **Je cherche un stage pour l'hiver 2027.** Je suis **ouvert à absolument tous les postes en TI**.
+🔎 **Je cherche un stage pour l'hiver 2027.** Je suis **ouvert à tous les postes en TI**.
 
 ---
 
@@ -147,14 +147,10 @@ Ma façon de travailler :
 
 | **Certification** | **Organisme** | **Statut** |
 | --- | --- | --- |
-| **CompTIA Security+ (SY0-701)** | CompTIA | 🔄 En préparation |
 | **Cisco – Réseautique (CCNA 1 à 3)** | Cisco Networking Academy | ✅ Cours complétés au DEC |
 
 ---
 
-## 🤝 On se parle ?
-
-Vous cherchez un stagiaire en TI ? Je suis ouvert à tous les postes. Écrivez-moi, je réponds rapidement.
 
 📧 **yssflhl@gmail.com** · 📍 Montréal, Québec
 
