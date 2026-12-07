@@ -4,7 +4,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Réseau / systèmes / sécurité, Montréal" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+techniques+de+l%27informatique;Syst%C3%A8mes+%7C+R%C3%A9seau+%7C+Virtualisation;Wazuh+%C2%B7+Active+Directory+%C2%B7+PKI;%C3%80+la+recherche+d%27un+stage+en+TI)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+techniques+de+l%27informatique;Syst%C3%A8mes+%7C+R%C3%A9seau+%7C+Virtualisation;Windows+Server+%C2%B7+Active+Directory+%C2%B7+PKI;Cisco+%C2%B7+pfSense+%C2%B7+VPN;VMware+ESXi+%C2%B7+Hyper-V+%C2%B7+Docker;PowerShell+%C2%B7+Bash+%C2%B7+Automatisation;D%C3%A9pannage+et+r%C3%A9solution+de+probl%C3%A8mes;%C3%80+la+recherche+d%27un+stage+en+TI)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](www.linkedin.com/in/yssflhl)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xsefzer)
