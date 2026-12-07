@@ -2,9 +2,9 @@
 
 [Français](./README.md) · **English**
 
-<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Networking and cybersecurity, defensive security (SOC), Montreal" />
+<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Networking and systems, open to any IT role, Montreal" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Networking%20%26%20cybersecurity%20graduate%3BDetection%20%7C%20Log%20analysis%20%7C%20SIEM%3BWazuh%20%C2%B7%20Active%20Directory%20%C2%B7%20PKI%3BStudying%20for%20CompTIA%20Security%2B%3BOpen%20to%20a%20cybersecurity%20internship)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer%20science%20technology%20graduate%3BSystems%20%7C%20Networking%20%7C%20Virtualization%3BWazuh%20%C2%B7%20Active%20Directory%20%C2%B7%20PKI%3BStudying%20for%20CompTIA%20Security%2B%3BOpen%20to%20any%20IT%20internship)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](LINKEDIN-URL)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xsefzer)
@@ -18,11 +18,11 @@
 
 <div align="center">
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: Youssef Lahlali, networking and cybersecurity graduate, internship winter 2027, focus on cybersecurity (SOC)" />
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: Youssef Lahlali, computer science technology graduate, internship winter 2027, open to any IT role" />
 
 </div>
 
-What I care about is **defensive security**: watching an environment, spotting what is abnormal in the logs, understanding the attack and responding to it.
+What I enjoy is **understanding how systems and networks work**, and finding the root cause of a problem. I also have an **interest in IT security**, which I practice in my labs.
 
 How I work:
 
@@ -30,7 +30,7 @@ How I work:
 - I **document everything**: commands, screenshots, problems and how I solved them
 - I don't let go of a technical problem until I've found the root cause
 
-🔎 **I'm looking for an internship for winter 2027.** I'm open to any area of IT, with a preference for **cybersecurity (SOC)**.
+🔎 **I'm looking for an internship for winter 2027.** I'm **open to absolutely any IT role**.
 
 ---
 
@@ -94,7 +94,7 @@ How I work:
     <td width="50%" valign="top">
       <a href="https://github.com/Xsefzer/Wazuh-SIEM-Lab"><img src="./assets/cover-wazuh.svg" width="100%" alt="Wazuh lab diagram" /></a>
       <h3><a href="https://github.com/Xsefzer/Wazuh-SIEM-Lab">Wazuh-SIEM-Lab</a></h3>
-      <p>Home SOC lab: a <b>Wazuh</b> server collects logs from a Windows host and raises alerts. <b>Detection and monitoring</b>, with a script and full documentation.</p>
+      <p>Home lab: a <b>Wazuh</b> server collects logs from a Windows host and raises alerts. <b>Detection and monitoring</b>, with a script and full documentation.</p>
       <img src="https://img.shields.io/badge/Wazuh-3AB7CB?style=flat-square" alt="Wazuh" />
       <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
       <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
@@ -154,7 +154,7 @@ How I work:
 
 ## 🤝 Let's talk
 
-Looking for an IT intern? I'm open to any area, and cybersecurity (SOC) is the one that draws me most. Reach out, I reply quickly.
+Looking for an IT intern? I'm open to any role. Reach out, I reply quickly.
 
 📧 **yssflhl@gmail.com** · 📍 Montreal, Quebec
 

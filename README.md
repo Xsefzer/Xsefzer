@@ -2,9 +2,9 @@
 
 **Français** · [English](./README.en.md)
 
-<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Réseautique et cybersécurité, sécurité défensive (SOC), Montréal" />
+<img src="./assets/banner.svg" width="100%" alt="Youssef Lahlali — Réseautique et systèmes, ouvert à tous les postes en TI, Montréal" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+r%C3%A9seautique+et+cybers%C3%A9curit%C3%A9;D%C3%A9tection+%7C+Analyse+de+journaux+%7C+SIEM;Wazuh+%C2%B7+Active+Directory+%C2%B7+PKI;CompTIA+Security%2B+en+pr%C3%A9paration;%C3%80+la+recherche+d%27un+stage+en+cybers%C3%A9curit%C3%A9)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Finissant+en+techniques+de+l%27informatique;Syst%C3%A8mes+%7C+R%C3%A9seau+%7C+Virtualisation;Wazuh+%C2%B7+Active+Directory+%C2%B7+PKI;CompTIA+Security%2B+en+pr%C3%A9paration;%C3%80+la+recherche+d%27un+stage+en+TI)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](LIEN-LINKEDIN)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xsefzer)
@@ -18,11 +18,11 @@
 
 <div align="center">
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal : Youssef Lahlali, finissant en réseautique et cybersécurité, stage hiver 2027, préférence cybersécurité (SOC)" />
+<img src="./assets/terminal.svg" width="100%" alt="Terminal : Youssef Lahlali, finissant en techniques de l'informatique, stage hiver 2027, ouvert à tous les postes en TI" />
 
 </div>
 
-Ce qui m'intéresse, c'est la **sécurité défensive** : surveiller un environnement, repérer ce qui est anormal dans les journaux, comprendre l'attaque et y répondre.
+Ce qui me plaît, c'est de **comprendre comment fonctionnent les systèmes et les réseaux**, et de trouver la cause d'un problème. J'ai aussi un **intérêt pour la sécurité informatique**, que je pratique dans mes laboratoires.
 
 Ma façon de travailler :
 
@@ -30,7 +30,7 @@ Ma façon de travailler :
 - Je **documente tout** : commandes, captures, problèmes rencontrés et solutions
 - Je ne lâche pas un problème technique tant que je n'ai pas trouvé la cause
 
-🔎 **Je cherche un stage pour l'hiver 2027.** Je suis ouvert à tous les domaines des TI, avec une préférence pour la **cybersécurité (SOC)**.
+🔎 **Je cherche un stage pour l'hiver 2027.** Je suis **ouvert à absolument tous les postes en TI**.
 
 ---
 
@@ -94,7 +94,7 @@ Ma façon de travailler :
     <td width="50%" valign="top">
       <a href="https://github.com/Xsefzer/Wazuh-SIEM-Lab"><img src="./assets/cover-wazuh.svg" width="100%" alt="Schéma du lab Wazuh" /></a>
       <h3><a href="https://github.com/Xsefzer/Wazuh-SIEM-Lab">Wazuh-SIEM-Lab</a></h3>
-      <p>Laboratoire SOC maison : un serveur <b>Wazuh</b> reçoit les journaux d'un poste Windows et affiche les alertes. <b>Détection et surveillance</b>, avec script et documentation.</p>
+      <p>Laboratoire maison : un serveur <b>Wazuh</b> reçoit les journaux d'un poste Windows et affiche les alertes. <b>Détection et surveillance</b>, avec script et documentation.</p>
       <img src="https://img.shields.io/badge/Wazuh-3AB7CB?style=flat-square" alt="Wazuh" />
       <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
       <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
@@ -154,7 +154,7 @@ Ma façon de travailler :
 
 ## 🤝 On se parle ?
 
-Vous cherchez un stagiaire en TI ? Je suis ouvert à tous les domaines, et la cybersécurité (SOC) est celui qui m'attire le plus. Écrivez-moi, je réponds rapidement.
+Vous cherchez un stagiaire en TI ? Je suis ouvert à tous les postes. Écrivez-moi, je réponds rapidement.
 
 📧 **yssflhl@gmail.com** · 📍 Montréal, Québec
 
